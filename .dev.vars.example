@@ -1,0 +1,5 @@
+API_KEY=replace-me
+DEFAULT_MODEL=llama3.1-8B
+SUPPORTED_MODELS=llama3.1-8B
+DEFAULT_TOP_K=8
+JIMMY_UPSTREAM_URL=https://chatjimmy.ai/api/chat

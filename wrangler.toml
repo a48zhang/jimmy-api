@@ -1,0 +1,8 @@
+name = "jimmy-openai-proxy"
+main = "src/worker.js"
+compatibility_date = "2026-03-31"
+
+[vars]
+DEFAULT_MODEL = "llama3.1-8B"
+DEFAULT_TOP_K = "8"
+JIMMY_UPSTREAM_URL = "https://chatjimmy.ai/api/chat"
